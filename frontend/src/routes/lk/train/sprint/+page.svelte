@@ -1,9 +1,5 @@
 <script>
-	import RainGame from '$lib/components/ai/RainGame.svelte';
-	import SprintGame from '$lib/components/ai/SprintGame.svelte';
-
-	// import SprintGame from '$lib/components/ai/SprintGame.svelte';
-	import SprintGameTwo from '$lib/components/ai/SprintGameTwo.svelte';
+	import DactilGame from '$lib/components/ai/DactilGame.svelte';
 </script>
 
 <div class="train-page">
@@ -11,9 +7,7 @@
 		<h1>Тренажер "Спринт"</h1>
 	</div>
 	<div class="train-page__content">
-		<!-- <SprintGame /> -->
-		<!-- <SprintGameTwo /> -->
-		<RainGame />
+		<DactilGame />
 	</div>
 </div>
 
